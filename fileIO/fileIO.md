@@ -23,6 +23,7 @@ int main(int argc, char *argv[]){
   fd = open("test.txt",  O_RDWR);     // #/ man 2 open
   if (-1 == fd){
       printf("error\n");
+      return -1;
   } else {
       printf("open %d successfully\n", fd);
   }
@@ -44,6 +45,7 @@ int main(int argc, char *argv[]){
   fd = open("test.txt",  O_RDWR);     // #/ man 2 open
   if (-1 == fd){
       printf("error");
+      return -1;
   } else {
       printf("open %d successfully", fd);
   }
@@ -71,6 +73,7 @@ int main(int argc, char *argv[]){
   fd = open("test.txt",  O_RDWR|O_CREAT, 0666);     // #/ man 2 open
   if (-1 == fd){
       printf("error\n");
+      return -1;
   } else {
       printf("open %d successfully\n", fd);
       ret = write(fd,writeBuf,strlen(writeBuf));
