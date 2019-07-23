@@ -10,7 +10,7 @@ int main(int argc, char *argv[]){
       perror("error");
       return -1;
   } else {
-      printf("计算文件长度: %d", lseek(fd, 0, SEEK_END)); // #/ 用lseek计算文件长度
+      printf("计算文件长度: %ld", lseek(fd, 0, SEEK_END)); // #/ 用lseek计算文件长度
   }
   close(fd);    // #/ man 2 close
 }
