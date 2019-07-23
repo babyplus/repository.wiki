@@ -9,14 +9,14 @@ int main(int argc, char *argv[]){
   int ret = 0;
   fd = open("test.txt",  O_RDWR);     // #/ man 2 open
   if (-1 == fd){
-      printf("error");
+      perror("error");
       return -1;
   } else {
       printf("open %d successfully", fd);
   }
   ret = read(fd, readBuf, 20);
   if(ret < 0){
-      printf("read error!\n");
+      perror("read error!\n");
       return -1;
   }else{
       printf("读取成功:读取了%d个字节,内容是:[%s]\n", ret, readBuf);

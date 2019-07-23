@@ -7,7 +7,7 @@ int main(int argc, char *argv[]){
   int fd = -1;     // #/ file descriptor 文件描述符
   fd = open("test.txt",  O_RDWR);     // #/ man 2 open
   if (-1 == fd){
-      printf("error\n");
+      perror("error");
       return -1;
   } else {
       printf("open %d successfully\n", fd);

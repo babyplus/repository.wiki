@@ -10,7 +10,7 @@ int main(int argc, char *argv[]){
   int ret = 0;
   fd = open("test.txt",  O_RDWR|O_CREAT, 0666);     // #/ man 2 open
   if (-1 == fd){
-      printf("error\n");
+      perror("error\n");
       return -1;
   } else {
       printf("open %d successfully\n", fd);
