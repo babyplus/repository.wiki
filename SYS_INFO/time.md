@@ -4,7 +4,7 @@
 
 常用的时间相关的API和C库函数有9个：time、ctime、localtime、gmtime、mktime、asctime、strftime、gettimeofday、settimeofday  
 
-![time.jpg](time.jpg)  
+![time.jpg](SYS_INFO/time.jpg)  
 
 ```
 #include<time.h>
